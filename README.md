@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Store Sales Forecasting Using Machine Learning and Time Series Analysis
 
 ## Dataset status
@@ -48,3 +49,6 @@ py -m streamlit run app.py
 - `models/feature_config.joblib`
 - `models/model_metadata.json`
 - `visualizations/*.png`
+=======
+# Sales-Forecast
+>>>>>>> 5b6f539b2fafee4d68b8f688bbdc5d79aea7656d
