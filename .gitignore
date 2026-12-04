@@ -232,3 +232,6 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 >>>>>>> 5b6f539b2fafee4d68b8f688bbdc5d79aea7656d
+
+# Large dataset excluded from GitHub (>100 MB)
+train.csv
